@@ -28,6 +28,6 @@ git push origin :release/version-number
 ```
 10. Run 
 ```
-pod trunk push VialerSIPLib-iOS.podspec --use-libraries --allow-warnings
+pod trunk push VialerSIPLib.podspec --use-libraries --allow-warnings
 ```
 11. You can check if the update has been applied: https://cocoapods.org/pods/VialerSIPLib
