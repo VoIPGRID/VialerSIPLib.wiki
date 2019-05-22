@@ -14,6 +14,12 @@ git checkout -b release/{version number}
 5. Set the correct version number in `VialerSIPLib.podspec`
 6. Add, commit and push these changes
 7. Merge these changes into master and develop
+```
+git checkout develop
+git merge release/{version number}
+git checkout master
+git merge release/{version number}
+```
 8. Tag master branch with the release version 
 ```
 git tag {version number} -m "{version number}"
