@@ -37,3 +37,5 @@ git push origin :release/version-number
 pod trunk push VialerSIPLib.podspec --use-libraries --allow-warnings
 ```
 11. You can check if the update has been applied: https://cocoapods.org/pods/VialerSIPLib
+
+12. Also mark the new version as released on Github by filing in {version_number} in https://github.com/VoIPGRID/VialerSIPLib/releases/new and press publish release
